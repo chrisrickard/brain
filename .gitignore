@@ -1,0 +1,6 @@
+.gbrain/
+*.pglite/
+.env
+.env.*
+*.pem
+*.key
